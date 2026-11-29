@@ -32,19 +32,19 @@
       padding: 24px 20px;
       -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 1440px; margin: 0 auto; }
+    .container { max-width: 1480px; margin: 0 auto; }
 
     /* Header */
     .top-header {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border-color);
+      margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--border-color); gap: 10px;
     }
     .header-title h2 { font-size: 1.35rem; font-weight: 700; display: flex; align-items: center; gap: 8px; }
     .pulse-dot {
       width: 8px; height: 8px; background-color: var(--accent-green); border-radius: 50%;
       box-shadow: 0 0 8px var(--accent-green); display: inline-block;
     }
-    .header-meta { display: flex; align-items: center; gap: 12px; font-size: 0.85rem; color: var(--text-muted); }
+    .header-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 0.85rem; color: var(--text-muted); }
     .security-badge {
       display: inline-flex; align-items: center; gap: 6px;
       background: rgba(16, 185, 129, 0.1); color: var(--accent-green);
@@ -54,7 +54,7 @@
 
     /* Section Headers */
     .section-title {
-      font-size: 1.18rem; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between;
+      font-size: 1.15rem; font-weight: 700; margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
     }
     .section-title span { display: flex; align-items: center; gap: 8px; }
 
@@ -63,11 +63,12 @@
       display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px;
     }
     @media (max-width: 900px) { .portfolio-summary-bar { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .portfolio-summary-bar { grid-template-columns: 1fr; } }
     .summary-card {
       background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 18px 20px;
     }
     .summary-label { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px; }
-    .summary-val { font-size: 1.4rem; font-weight: 700; color: #ffffff; }
+    .summary-val { font-size: 1.38rem; font-weight: 700; color: #ffffff; }
     .summary-sub { font-size: 0.8rem; margin-top: 4px; font-weight: 500; }
 
     .card-box {
@@ -76,14 +77,14 @@
 
     /* Table */
     .table-container { width: 100%; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; text-align: left; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.83rem; text-align: left; }
     th {
       background: #0d1527; color: var(--text-muted); font-weight: 600; padding: 11px 10px;
       border-bottom: 1px solid var(--border-color); white-space: nowrap; text-align: right;
     }
     th:first-child { text-align: left; }
     td {
-      padding: 11px 10px; border-bottom: 1px solid rgba(35, 48, 75, 0.5); vertical-align: middle; text-align: right;
+      padding: 10px 9px; border-bottom: 1px solid rgba(35, 48, 75, 0.5); vertical-align: middle; text-align: right;
     }
     td:first-child { text-align: left; }
     tr:hover td { background: rgba(30, 41, 59, 0.35); }
@@ -99,14 +100,12 @@
       background: rgba(56, 189, 248, 0.15); color: var(--accent-blue); font-weight: 600; margin-left: 8px;
     }
     tr.child-etf-row { background: #0c1220; display: none; }
-    tr.child-etf-row.is-open { display: table-row !important; }
-    tr.child-etf-row td:first-child { padding-left: 28px; color: #cbd5e1; border-left: 3px solid var(--accent-blue); }
 
     /* Filter buttons */
     .filter-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
     .filter-btn {
       background: #1e293b; border: 1px solid var(--border-color); color: var(--text-muted);
-      padding: 6px 14px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.15s;
+      padding: 6px 13px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.15s;
     }
     .filter-btn.active, .filter-btn:hover { background: #2563eb; color: #ffffff; border-color: #2563eb; }
 
@@ -124,14 +123,14 @@
     }
 
     /* Grid */
-    .main-grid { display: grid; grid-template-columns: 2.3fr 0.7fr; gap: 20px; margin-bottom: 28px; }
+    .main-grid { display: grid; grid-template-columns: 2.35fr 0.65fr; gap: 20px; margin-bottom: 28px; }
     @media (max-width: 1200px) { .main-grid { grid-template-columns: 1fr; } }
 
     /* Guru list */
     .guru-item { display: flex; flex-direction: column; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--border-color); }
     .guru-item:last-child { border-bottom: none; }
     .guru-header-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.85rem; }
-    .guru-gap-tag { font-size: 0.75rem; font-weight: 600; padding: 2px 6px; border-radius: 4px; }
+    .guru-gap-tag { font-size: 0.74rem; font-weight: 600; padding: 2px 6px; border-radius: 4px; }
     .gap-under { background: rgba(244, 63, 94, 0.15); color: var(--accent-red); border: 1px solid rgba(244, 63, 94, 0.3); }
     .gap-over { background: rgba(16, 185, 129, 0.15); color: var(--accent-green); border: 1px solid rgba(16, 185, 129, 0.3); }
     .bar-container { display: flex; flex-direction: column; gap: 4px; font-size: 0.74rem; color: var(--text-muted); }
@@ -159,8 +158,8 @@
       border: 1px solid #f59e0b; border-radius: 12px; padding: 14px 18px; margin-bottom: 22px; display: none;
     }
     .alert-banner-header {
-      display: flex; justify-content: space-between; align-items: center;
-      font-weight: 800; font-size: 0.95rem; color: #fbbf24; margin-bottom: 8px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      font-weight: 800; font-size: 0.95rem; color: #fbbf24; margin-bottom: 10px;
     }
     .alert-chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
     .alert-chip {
@@ -170,7 +169,7 @@
     .alert-chip.profit { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.45); }
     .alert-chip.loss { background: rgba(244, 63, 94, 0.2); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.45); }
     .target-input {
-      width: 54px; background: #0d1527; border: 1px solid #334155; color: #f8fafc;
+      width: 52px; background: #0d1527; border: 1px solid #334155; color: #f8fafc;
       border-radius: 4px; padding: 3px 5px; text-align: right; font-size: 0.78rem; font-weight: 700;
     }
     .qty-input {
@@ -178,7 +177,7 @@
       border-radius: 4px; padding: 4px 6px; text-align: right; font-size: 0.82rem; font-weight: 700;
     }
     .price-input {
-      width: 84px; background: #0d1527; border: 1px solid #334155; color: #cbd5e1;
+      width: 82px; background: #0d1527; border: 1px solid #334155; color: #cbd5e1;
       border-radius: 4px; padding: 4px 6px; text-align: right; font-size: 0.8rem; font-weight: 600;
     }
     .target-input:focus, .qty-input:focus, .price-input:focus { outline: none; border-color: #38bdf8; background: #162033; }
@@ -190,6 +189,21 @@
     .sig-sell-profit { background: #10b981; color: #052e16; }
     .sig-sell-loss { background: #f43f5e; color: #ffffff; }
     .sig-hold { background: #1e293b; color: #64748b; }
+
+    /* JSON 백업 모달 */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.72); display: none;
+      align-items: center; justify-content: center; z-index: 9999; padding: 20px;
+    }
+    .modal-box {
+      background: #111827; border: 1px solid #38bdf8; border-radius: 14px;
+      width: 100%; max-width: 760px; padding: 20px;
+    }
+    .modal-textarea {
+      width: 100%; height: 280px; background: #0b0f19; color: #e2e8f0;
+      border: 1px solid #334155; border-radius: 8px; padding: 10px;
+      font-family: monospace; font-size: 0.78rem; margin: 12px 0;
+    }
   </style>
 </head>
 <body>
@@ -208,7 +222,7 @@
         AES-256 종단간 암호화 적용 (삼성증권 4개 계좌)
       </span>
       <span id="lastUpdatedWrapper" style="font-size:0.83rem; color:var(--text-muted); display:inline-flex; align-items:center; gap:4px;">
-        마지막 갱신: <strong id="lastUpdatedTime" style="color:#ffffff; font-family:monospace; font-size:0.88rem;">2026-11-29 21:25:13 (자동 마감 확정)</strong>
+        마지막 갱신: <strong id="lastUpdatedTime" style="color:#ffffff; font-family:monospace; font-size:0.88rem;">2026-11-29 18:00:00 (자동 마감 확정)</strong>
       </span>
       <div class="refresh-badge" id="btnRefreshAction" onclick="triggerRealtimeRefresh()" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; background:rgba(56,189,248,0.12); color:var(--accent-blue); border:1px solid rgba(56,189,248,0.35); padding:5px 12px; border-radius:9999px; font-size:0.78rem; font-weight:600; transition:all 0.2s;" title="클릭 시 현재 시간으로 실시간 갱신">
         <svg id="refreshSpinIcon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="transition: transform 0.5s ease;"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
@@ -255,7 +269,7 @@
   <div id="tradeAlertBanner" class="alert-banner-box">
     <div class="alert-banner-header">
       <span>🔔 매수 단가 기준 목표 수익·손실률 도달 종목 알림 (<span id="tradeAlertCount">0</span>건)</span>
-      <button onclick="requestBrowserNotification()" style="background:#f59e0b; color:#111827; border:none; padding:4px 10px; border-radius:6px; font-size:0.75rem; font-weight:800; cursor:pointer;">
+      <button onclick="requestBrowserNotification()" style="background:#f59e0b; color:#111827; border:none; padding:5px 11px; border-radius:6px; font-size:0.76rem; font-weight:800; cursor:pointer;">
         브라우저 푸시 알림 허용
       </button>
     </div>
@@ -266,23 +280,23 @@
   <section class="portfolio-summary-bar">
     <div class="summary-card">
       <div class="summary-label">4개 계좌 총 평가금액 (삼성증권 79개 종목)</div>
-      <div class="summary-val" style="color:#ffffff;">₩ 509,340,783</div>
-      <div class="summary-sub down">▼ -₩ 115,173,072 (-18.44%)</div>
+      <div class="summary-val" id="sumTotalEval" style="color:#ffffff;">₩ 564,396,113</div>
+      <div class="summary-sub down" id="sumTotalSub">▼ -₩ 60,117,742 (-9.63%)</div>
     </div>
     <div class="summary-card">
       <div class="summary-label">커버드콜 ETF 평가금액 (34개 종목)</div>
-      <div class="summary-val" style="color:#f87171;">₩ 272,388,720 (53.48%)</div>
+      <div class="summary-val" id="sumCoveredVal" style="color:#f87171;">₩ 305,884,075 (54.20%)</div>
       <div class="summary-sub" style="color:#fca5a5;">⚠️ 권장 상한(25~30%) 대폭 초과 상태</div>
     </div>
     <div class="summary-card">
-      <div class="summary-label">최근 3개월(9~11월) 수령 분배금 합계</div>
-      <div class="summary-val" style="color:var(--accent-green);">₩ 9,606,524</div>
-      <div class="summary-sub" style="color:var(--accent-green);">월평균 약 3,202,174원 현금흐름</div>
+      <div class="summary-label" id="sum3mDivLabel">최근 3개월(9~11월) 수령 분배금 합계</div>
+      <div class="summary-val" id="sum3mDivVal" style="color:var(--accent-green);">₩ 14,219,554</div>
+      <div class="summary-sub" id="sum3mDivSub" style="color:var(--accent-green);">월평균 약 4,739,851원 현금흐름</div>
     </div>
     <div class="summary-card">
-      <div class="summary-label">11월 누적 수령 배당금 (자동 집계)</div>
-      <div class="summary-val" style="color:var(--accent-blue);">₩ 2,201,500</div>
-      <div class="summary-sub up">ACE 미국500(약 180만) 입금 시 520만 달성</div>
+      <div class="summary-label" id="sumCurMonthLabel">11월 누적 수령 배당금 (자동 집계)</div>
+      <div class="summary-val" id="sumCurMonthVal" style="color:var(--accent-blue);">₩ 4,835,000</div>
+      <div class="summary-sub up" id="sumCurMonthSub">보유 수량 × 월별 분배금 단가 자동 계산</div>
     </div>
   </section>
 
@@ -368,7 +382,7 @@
         커버드콜 비중 축소 ➔ 일반 ETF 교체 매수 시뮬레이터
       </span>
       <span style="font-size:0.75rem; background:rgba(239,68,68,0.15); color:#f87171; border:1px solid rgba(239,68,68,0.3); padding:3px 8px; border-radius:6px; font-weight:700;">
-        ⚠️ 실보유 커버드콜 54.18% (3억 588만) ➔ 권장 25% 목표
+        ⚠️ 실보유 커버드콜 비중 축소 ➔ 권장 25% 목표
       </span>
     </div>
     <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:16px; background:#0d1527; padding:16px; border-radius:10px; border:1px solid var(--border-color);">
@@ -446,7 +460,7 @@
           <span style="color:#f43f5e; margin-left:2px;">손실-</span>
           <input type="number" id="bulkTargetDown" value="15" step="1" class="target-input" style="width:46px;">%
           <button onclick="applyBulkTargets()" style="background:#2563eb; color:#fff; border:none; padding:4px 8px; border-radius:4px; font-weight:700; cursor:pointer;">전체적용</button>
-          <button onclick="exportHoldingsJson()" style="background:#059669; color:#fff; border:none; padding:4px 8px; border-radius:4px; font-weight:700; cursor:pointer;" title="수량 변경 내역을 GitHub에 반영할 수 있도록 JSON 복사">📋 수정된 JSON 복사</button>
+          <button onclick="openExportModal()" style="background:#059669; color:#fff; border:none; padding:4px 8px; border-radius:4px; font-weight:700; cursor:pointer;" title="수량·매수가·목표치 변경 내역을 GitHub에 영구 저장하기 위해 복사">📋 수정된 JSON 내보내기</button>
           <button onclick="resetAllCustomEdits()" style="background:#334155; color:#cbd5e1; border:none; padding:4px 8px; border-radius:4px; font-weight:600; cursor:pointer;">초기화</button>
         </div>
       </div>
@@ -505,7 +519,7 @@
       </div>
       <div class="calc-row">
         <span style="color:var(--text-muted);">최근 3개월 월평균 가용 분배금</span>
-        <span class="calc-highlight">₩ 4,739,851</span>
+        <span class="calc-highlight" id="rebalAvgDiv">₩ 4,739,851</span>
       </div>
       <div class="calc-row">
         <span style="color:var(--text-muted);">구루 갭 기반 추천 매수 ETF</span>
@@ -552,21 +566,39 @@
 
 </div>
 
+<!-- 수정된 수량/목표 JSON 내보내기 모달 -->
+<div id="exportModal" class="modal-overlay" onclick="if(event.target===this) closeExportModal()">
+  <div class="modal-box">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <strong style="font-size:1.0rem; color:#38bdf8;">📋 수정된 보유 수량·매수가·목표치 데이터 내보내기</strong>
+      <button onclick="closeExportModal()" style="background:#334155; color:#fff; border:none; padding:4px 10px; border-radius:6px; cursor:pointer;">닫기</button>
+    </div>
+    <p style="font-size:0.8rem; color:#94a3b8; margin-top:6px;">
+      아래 코드를 복사해 GitHub의 <code>index.html</code> 안의 <code>__START_HOLDINGS_DATA__</code> 와 <code>__END_HOLDINGS_DATA__</code> 사이에 붙여넣으시면 변경된 수량으로 배당금과 종가가 영구 자동 계산됩니다.
+    </p>
+    <textarea id="exportTextarea" class="modal-textarea" readonly></textarea>
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button onclick="copyExportTextarea()" style="background:#10b981; color:#052e16; border:none; padding:8px 16px; border-radius:6px; font-weight:800; cursor:pointer;">클립보드에 복사하기</button>
+    </div>
+  </div>
+</div>
+
 <script>
+  /* __START_DIV_MATRIX__ */
   const divMatrixAccounts = [
   {
     "id": "acc_a",
     "name": "연금 A 계좌",
     "principal": "₩ 43,758,489",
-    "retNoDiv": "-16.32%",
-    "divYield": "+8.20%",
-    "retCum": "-8.12%",
-    "evalCum": "₩ 36,616,922",
+    "retNoDiv": "-5.83%",
+    "divYield": "+3.23%",
+    "retCum": "-2.60%",
+    "evalCum": "₩ 41,206,612",
     "buyCum": "₩ 43,758,489",
-    "divTotal": "₩ 3,588,569",
+    "divTotal": "₩ 1,415,241",
     "d24": "₩ 329,231",
     "d25": "₩ 1,076,659",
-    "d26": "₩ 2,182,679",
+    "d26": "₩ 1,286,465",
     "monthly": [
       95000,
       98000,
@@ -577,50 +609,23 @@
       128776,
       464392,
       464123,
-      251888,
-      253500,
+      357950,
+      360000,
       365000
     ],
     "etfs": [
       {
-        "name": "RISE 200위클리커버드콜 (A475720)",
-        "principal": "₩ 5,749,886",
-        "retNoDiv": "-19.36%",
-        "divYield": "+10.80%",
-        "retCum": "-8.56%",
-        "evalCum": "₩ 4,636,900",
-        "buyCum": "₩ 5,749,886",
-        "divTotal": "₩ 620,950",
-        "d24": "-",
-        "d25": "₩ 122,435",
-        "d26": "₩ 498,515",
-        "monthly": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          122435,
-          125040,
-          125040,
-          126000,
-          127000
-        ]
-      },
-      {
         "name": "KODEX 미국AI테크TOP10타겟커버드콜 (A483280)",
         "principal": "₩ 6,232,990",
-        "retNoDiv": "-15.22%",
-        "divYield": "+6.07%",
-        "retCum": "-9.15%",
-        "evalCum": "₩ 5,284,260",
+        "retNoDiv": "+2.19%",
+        "divYield": "+3.67%",
+        "retCum": "+5.86%",
+        "evalCum": "₩ 6,369,570",
         "buyCum": "₩ 6,232,990",
-        "divTotal": "₩ 378,066",
+        "divTotal": "₩ 228,780",
         "d24": "-",
         "d25": "₩ 65,286",
-        "d26": "₩ 312,780",
+        "d26": "₩ 228,780",
         "monthly": [
           0,
           0,
@@ -637,17 +642,71 @@
         ]
       },
       {
+        "name": "RISE 200위클리커버드콜 (A475720)",
+        "principal": "₩ 5,749,886",
+        "retNoDiv": "-5.40%",
+        "divYield": "+6.48%",
+        "retCum": "+1.08%",
+        "evalCum": "₩ 5,439,240",
+        "buyCum": "₩ 5,749,886",
+        "divTotal": "₩ 372,515",
+        "d24": "-",
+        "d25": "₩ 122,435",
+        "d26": "₩ 372,515",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          122435,
+          125040,
+          125040,
+          126000,
+          127000
+        ]
+      },
+      {
+        "name": "ACE 미국500데일리타겟커버드콜(합성) (A480030)",
+        "principal": "₩ 5,739,560",
+        "retNoDiv": "-11.19%",
+        "divYield": "+5.98%",
+        "retCum": "-5.21%",
+        "evalCum": "₩ 5,097,465",
+        "buyCum": "₩ 5,739,560",
+        "divTotal": "₩ 343,125",
+        "d24": "-",
+        "d25": "₩ 114,741",
+        "d26": "₩ 220,149",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          122976,
+          114741,
+          105408,
+          0,
+          110000,
+          112000
+        ]
+      },
+      {
         "name": "TIGER 미국나스닥100타겟데일리커버드콜 (A486290)",
         "principal": "₩ 3,146,400",
-        "retNoDiv": "-9.12%",
-        "divYield": "+6.89%",
-        "retCum": "-2.23%",
-        "evalCum": "₩ 2,859,360",
+        "retNoDiv": "+3.57%",
+        "divYield": "+4.11%",
+        "retCum": "+7.68%",
+        "evalCum": "₩ 3,258,640",
         "buyCum": "₩ 3,146,400",
-        "divTotal": "₩ 216,736",
+        "divTotal": "₩ 129,444",
         "d24": "-",
         "d25": "₩ 43,792",
-        "d26": "₩ 172,944",
+        "d26": "₩ 129,444",
         "monthly": [
           0,
           0,
@@ -669,15 +728,15 @@
     "id": "acc_b",
     "name": "연금 B 계좌",
     "principal": "₩ 160,057,153",
-    "retNoDiv": "-20.23%",
-    "divYield": "+4.55%",
-    "retCum": "-15.68%",
-    "evalCum": "₩ 127,669,783",
+    "retNoDiv": "-8.79%",
+    "divYield": "+2.26%",
+    "retCum": "-6.53%",
+    "evalCum": "₩ 145,982,222",
     "buyCum": "₩ 160,057,153",
-    "divTotal": "₩ 7,287,015",
+    "divTotal": "₩ 3,615,216",
     "d24": "₩ 506,373",
     "d25": "₩ 1,301,468",
-    "d26": "₩ 5,479,174",
+    "d26": "₩ 3,442,512",
     "monthly": [
       210000,
       215000,
@@ -688,50 +747,23 @@
       172704,
       1235969,
       1171309,
-      777192,
-      782000,
+      1035234,
+      1050000,
       1080000
     ],
     "etfs": [
       {
-        "name": "RISE 200위클리커버드콜 (A475720)",
-        "principal": "₩ 9,777,205",
-        "retNoDiv": "-29.00%",
-        "divYield": "+9.50%",
-        "retCum": "-19.50%",
-        "evalCum": "₩ 6,942,000",
-        "buyCum": "₩ 9,777,205",
-        "divTotal": "₩ 929,000",
-        "d24": "-",
-        "d25": "₩ 183,300",
-        "d26": "₩ 745,700",
-        "monthly": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          183300,
-          187200,
-          187200,
-          188000,
-          190000
-        ]
-      },
-      {
         "name": "KODEX 미국AI테크TOP10타겟커버드콜 (A483280)",
         "principal": "₩ 23,841,945",
-        "retNoDiv": "-18.69%",
-        "divYield": "+5.82%",
-        "retCum": "-12.87%",
-        "evalCum": "₩ 19,385,090",
+        "retNoDiv": "-1.99%",
+        "divYield": "+3.52%",
+        "retCum": "+1.53%",
+        "evalCum": "₩ 23,366,505",
         "buyCum": "₩ 23,841,945",
-        "divTotal": "₩ 1,388,769",
+        "divTotal": "₩ 839,270",
         "d24": "-",
         "d25": "₩ 239,499",
-        "d26": "₩ 1,149,270",
+        "d26": "₩ 839,270",
         "monthly": [
           0,
           0,
@@ -748,44 +780,17 @@
         ]
       },
       {
-        "name": "TIGER 미국나스닥100타겟데일리커버드콜 (A486290)",
-        "principal": "₩ 8,956,005",
-        "retNoDiv": "-7.49%",
-        "divYield": "+7.01%",
-        "retCum": "-0.48%",
-        "evalCum": "₩ 8,285,040",
-        "buyCum": "₩ 8,956,005",
-        "divTotal": "₩ 627,954",
-        "d24": "-",
-        "d25": "₩ 126,888",
-        "d26": "₩ 501,066",
-        "monthly": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          126888,
-          123156,
-          125022,
-          126000,
-          128000
-        ]
-      },
-      {
         "name": "SOL 팔란티어미국채커버드콜혼합 (A0040X0)",
         "principal": "₩ 12,666,538",
-        "retNoDiv": "-22.70%",
-        "divYield": "+6.28%",
-        "retCum": "-16.42%",
-        "evalCum": "₩ 9,791,040",
+        "retNoDiv": "-17.94%",
+        "divYield": "+3.78%",
+        "retCum": "-14.16%",
+        "evalCum": "₩ 10,394,520",
         "buyCum": "₩ 12,666,538",
-        "divTotal": "₩ 795,320",
+        "divTotal": "₩ 478,272",
         "d24": "-",
         "d25": "₩ 159,048",
-        "d26": "₩ 636,272",
+        "d26": "₩ 478,272",
         "monthly": [
           0,
           0,
@@ -800,6 +805,60 @@
           158000,
           160000
         ]
+      },
+      {
+        "name": "RISE 200위클리커버드콜 (A475720)",
+        "principal": "₩ 9,777,205",
+        "retNoDiv": "-16.71%",
+        "divYield": "+5.70%",
+        "retCum": "-11.01%",
+        "evalCum": "₩ 8,143,200",
+        "buyCum": "₩ 9,777,205",
+        "divTotal": "₩ 557,700",
+        "d24": "-",
+        "d25": "₩ 183,300",
+        "d26": "₩ 557,700",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          183300,
+          187200,
+          187200,
+          188000,
+          190000
+        ]
+      },
+      {
+        "name": "TIGER 미국나스닥100타겟데일리커버드콜 (A486290)",
+        "principal": "₩ 8,956,005",
+        "retNoDiv": "+5.43%",
+        "divYield": "+4.19%",
+        "retCum": "+9.62%",
+        "evalCum": "₩ 9,441,960",
+        "buyCum": "₩ 8,956,005",
+        "divTotal": "₩ 375,066",
+        "d24": "-",
+        "d25": "₩ 126,888",
+        "d26": "₩ 375,066",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          126888,
+          123156,
+          125022,
+          126000,
+          128000
+        ]
       }
     ]
   },
@@ -807,15 +866,15 @@
     "id": "acc_isa",
     "name": "ISA 계좌",
     "principal": "₩ 51,823,672",
-    "retNoDiv": "-31.29%",
-    "divYield": "+5.08%",
-    "retCum": "-26.22%",
-    "evalCum": "₩ 35,607,250",
+    "retNoDiv": "-22.37%",
+    "divYield": "+2.12%",
+    "retCum": "-20.25%",
+    "evalCum": "₩ 40,231,915",
     "buyCum": "₩ 51,823,672",
-    "divTotal": "₩ 2,630,648",
+    "divTotal": "₩ 1,100,284",
     "d24": "₩ 116,033",
     "d25": "₩ 656,331",
-    "d26": "₩ 1,858,284",
+    "d26": "₩ 958,044",
     "monthly": [
       80000,
       85000,
@@ -827,22 +886,22 @@
       399446,
       339538,
       219060,
-      220000,
+      225000,
       230000
     ],
     "etfs": [
       {
         "name": "RISE 200위클리커버드콜 (A475720)",
         "principal": "₩ 9,322,772",
-        "retNoDiv": "-27.92%",
-        "divYield": "+9.46%",
-        "retCum": "-18.46%",
-        "evalCum": "₩ 6,719,500",
+        "retNoDiv": "-15.45%",
+        "divYield": "+5.68%",
+        "retCum": "-9.77%",
+        "evalCum": "₩ 7,882,200",
         "buyCum": "₩ 9,322,772",
-        "divTotal": "₩ 882,110",
+        "divTotal": "₩ 529,855",
         "d24": "-",
         "d25": "₩ 172,255",
-        "d26": "₩ 709,855",
+        "d26": "₩ 529,855",
         "monthly": [
           0,
           0,
@@ -859,17 +918,44 @@
         ]
       },
       {
+        "name": "ACE 미국500데일리타겟커버드콜(합성) (A480030)",
+        "principal": "₩ 7,127,464",
+        "retNoDiv": "-13.63%",
+        "divYield": "+5.65%",
+        "retCum": "-7.98%",
+        "evalCum": "₩ 6,155,955",
+        "buyCum": "₩ 7,127,464",
+        "divTotal": "₩ 402,421",
+        "d24": "-",
+        "d25": "₩ 134,805",
+        "d26": "₩ 260,181",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          142240,
+          134805,
+          125376,
+          0,
+          130000,
+          135000
+        ]
+      },
+      {
         "name": "KODEX 미국AI테크TOP10타겟커버드콜 (A483280)",
         "principal": "₩ 3,552,710",
-        "retNoDiv": "-28.56%",
-        "divYield": "+4.87%",
-        "retCum": "-23.69%",
-        "evalCum": "₩ 2,537,960",
+        "retNoDiv": "-13.89%",
+        "divYield": "+2.94%",
+        "retCum": "-10.95%",
+        "evalCum": "₩ 3,059,220",
         "buyCum": "₩ 3,552,710",
-        "divTotal": "₩ 173,186",
+        "divTotal": "₩ 104,404",
         "d24": "-",
         "d25": "₩ 28,782",
-        "d26": "₩ 144,404",
+        "d26": "₩ 104,404",
         "monthly": [
           0,
           0,
@@ -891,15 +977,15 @@
     "id": "acc_dc",
     "name": "연금 DC 계좌",
     "principal": "₩ 368,874,541",
-    "retNoDiv": "-16.11%",
-    "divYield": "+3.61%",
-    "retCum": "-12.50%",
-    "evalCum": "₩ 309,446,828",
+    "retNoDiv": "-8.60%",
+    "divYield": "+3.26%",
+    "retCum": "-5.34%",
+    "evalCum": "₩ 337,144,428",
     "buyCum": "₩ 368,874,541",
-    "divTotal": "₩ 13,307,680",
+    "divTotal": "₩ 12,033,557",
     "d24": "₩ 0",
     "d25": "₩ 35,187",
-    "d26": "₩ 13,272,493",
+    "d26": "₩ 8,532,533",
     "monthly": [
       450000,
       470000,
@@ -910,23 +996,23 @@
       1680000,
       3464579,
       3246930,
-      934984,
-      946000,
+      1821024,
+      3200000,
       3300000
     ],
     "etfs": [
       {
-        "name": "RISE 200위클리커버드콜 (A475720)",
-        "principal": "₩ 13,080,000",
-        "retNoDiv": "+2.06%",
-        "divYield": "+13.69%",
-        "retCum": "+15.75%",
-        "evalCum": "₩ 13,350,000",
-        "buyCum": "₩ 13,080,000",
-        "divTotal": "₩ 1,790,000",
+        "name": "ACE 미국S&P500데일리타겟커버드콜(합성) (A480030)",
+        "principal": "₩ 84,720,336",
+        "retNoDiv": "-17.89%",
+        "divYield": "+5.53%",
+        "retCum": "-12.36%",
+        "evalCum": "₩ 69,562,500",
+        "buyCum": "₩ 84,720,336",
+        "divTotal": "₩ 4,687,500",
         "d24": "-",
-        "d25": "₩ 352,500",
-        "d26": "₩ 1,437,500",
+        "d25": "-",
+        "d26": "₩ 4,687,500",
         "monthly": [
           0,
           0,
@@ -934,26 +1020,26 @@
           0,
           0,
           0,
+          1680000,
+          1567500,
+          1440000,
           0,
-          352500,
-          360000,
-          360000,
-          365000,
-          370000
+          1500000,
+          1550000
         ]
       },
       {
         "name": "KODEX 미국AI테크TOP10타겟커버드콜 (A483280)",
         "principal": "₩ 25,499,710",
-        "retNoDiv": "-18.22%",
-        "divYield": "+5.86%",
-        "retCum": "-12.36%",
-        "evalCum": "₩ 20,852,940",
+        "retNoDiv": "-1.60%",
+        "divYield": "+3.54%",
+        "retCum": "+1.94%",
+        "evalCum": "₩ 25,091,790",
         "buyCum": "₩ 25,499,710",
-        "divTotal": "₩ 1,495,454",
+        "divTotal": "₩ 902,820",
         "d24": "-",
         "d25": "₩ 257,634",
-        "d26": "₩ 1,237,820",
+        "d26": "₩ 902,820",
         "monthly": [
           0,
           0,
@@ -972,15 +1058,15 @@
       {
         "name": "TIGER 미국나스닥100타겟데일리커버드콜 (A486290)",
         "principal": "₩ 17,884,370",
-        "retNoDiv": "-9.33%",
-        "divYield": "+6.87%",
-        "retCum": "-2.46%",
-        "evalCum": "₩ 16,214,880",
+        "retNoDiv": "+3.33%",
+        "divYield": "+4.10%",
+        "retCum": "+7.43%",
+        "evalCum": "₩ 18,479,120",
         "buyCum": "₩ 17,884,370",
-        "divTotal": "₩ 1,228,388",
+        "divTotal": "₩ 734,052",
         "d24": "-",
         "d25": "₩ 248,336",
-        "d26": "₩ 980,052",
+        "d26": "₩ 734,052",
         "monthly": [
           0,
           0,
@@ -995,10 +1081,1156 @@
           246000,
           250000
         ]
+      },
+      {
+        "name": "RISE 200위클리커버드콜 (A475720)",
+        "principal": "₩ 13,080,000",
+        "retNoDiv": "+17.78%",
+        "divYield": "+8.20%",
+        "retCum": "+25.98%",
+        "evalCum": "₩ 15,405,000",
+        "buyCum": "₩ 13,080,000",
+        "divTotal": "₩ 1,072,500",
+        "d24": "-",
+        "d25": "₩ 352,500",
+        "d26": "₩ 1,072,500",
+        "monthly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          352500,
+          360000,
+          360000,
+          365000,
+          370000
+        ]
       }
     ]
   }
 ];
+  /* __END_DIV_MATRIX__ */
+
+  /* __START_HOLDINGS_DATA__ */
+  const holdingsData = [
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A161510",
+    "name": "PLUS 고배당주",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 75,
+    "evalTotal": 1743375.0,
+    "buyTotal": 1749870.0,
+    "diff": -6495.0,
+    "ret": -0.37,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A160580",
+    "name": "TIGER 구리실물",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 12,
+    "evalTotal": 191220.0,
+    "buyTotal": 196920.0,
+    "diff": -5700.0,
+    "ret": -2.89,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A396500",
+    "name": "TIGER 반도체TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 39,
+    "evalTotal": 1157715.0,
+    "buyTotal": 1992545.0,
+    "diff": -834830.0,
+    "ret": -41.9,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A441680",
+    "name": "TIGER 미국나스닥100커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 200,
+    "evalTotal": 2128000.0,
+    "buyTotal": 2090000.0,
+    "diff": 38000.0,
+    "ret": 1.82,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A473330",
+    "name": "SOL 미국30년국채커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 10,
+    "evalTotal": 75350.0,
+    "buyTotal": 93450.0,
+    "diff": -18100.0,
+    "ret": -19.37,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A475720",
+    "name": "RISE 200위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 521,
+    "evalTotal": 5439240.0,
+    "buyTotal": 5749886.0,
+    "diff": -310646.0,
+    "ret": -5.4,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A480030",
+    "name": "ACE 미국500데일리타겟커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 549,
+    "evalTotal": 5097465.0,
+    "buyTotal": 5739560.0,
+    "diff": -642095.0,
+    "ret": -11.19,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A483280",
+    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 558,
+    "evalTotal": 6369570.0,
+    "buyTotal": 6232990.0,
+    "diff": 136580.0,
+    "ret": 2.19,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A483290",
+    "name": "KODEX 미국배당다우존스타겟커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 38,
+    "evalTotal": 372020.0,
+    "buyTotal": 343710.0,
+    "diff": 28310.0,
+    "ret": 8.24,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A486290",
+    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 322,
+    "evalTotal": 3258640.0,
+    "buyTotal": 3146400.0,
+    "diff": 112240.0,
+    "ret": 3.57,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A487230",
+    "name": "KODEX 미국AI전력핵심인프라",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 67,
+    "evalTotal": 1170825.0,
+    "buyTotal": 884460.0,
+    "diff": 286365.0,
+    "ret": 32.38,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A489030",
+    "name": "PLUS 고배당주위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 69,
+    "evalTotal": 419520.0,
+    "buyTotal": 711975.0,
+    "diff": -292455.0,
+    "ret": -41.08,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A494300",
+    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 184,
+    "evalTotal": 1580560.0,
+    "buyTotal": 1842240.0,
+    "diff": -261680.0,
+    "ret": -14.2,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A498410",
+    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 116,
+    "evalTotal": 1252800.0,
+    "buyTotal": 1444790.0,
+    "diff": -191990.0,
+    "ret": -13.29,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0040X0",
+    "name": "SOL 팔란티어미국채커버드콜혼합",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 144,
+    "evalTotal": 1326960.0,
+    "buyTotal": 1614213.0,
+    "diff": -287253.0,
+    "ret": -17.8,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0047A0",
+    "name": "TIGER 차이나테크TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 127,
+    "evalTotal": 1341120.0,
+    "buyTotal": 1589370.0,
+    "diff": -248250.0,
+    "ret": -15.62,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0047R0",
+    "name": "RISE 팔란티어고정테크100",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 122,
+    "evalTotal": 1886730.0,
+    "buyTotal": 1680380.0,
+    "diff": 206350.0,
+    "ret": 12.28,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0048K0",
+    "name": "KODEX 차이나휴머노이드로봇",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 22,
+    "evalTotal": 144980.0,
+    "buyTotal": 192060.0,
+    "diff": -47080.0,
+    "ret": -24.51,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0052D0",
+    "name": "TIGER 코리아배당다우존스",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 124,
+    "evalTotal": 1823420.0,
+    "buyTotal": 1782980.0,
+    "diff": 40440.0,
+    "ret": 2.27,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "A0162Z0",
+    "name": "RISE 삼성전자SK하이닉스채권혼합50",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 100,
+    "evalTotal": 1198000.0,
+    "buyTotal": 1467500.0,
+    "diff": -269500.0,
+    "ret": -18.36,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 A 계좌",
+    "ticker": "1051068",
+    "name": "삼성신종종류형MMF제4호-CP",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 3167557,
+    "evalTotal": 3167557.0,
+    "buyTotal": 3213190.0,
+    "diff": -45633.0,
+    "ret": -1.42,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A069500",
+    "name": "KODEX 200",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 138,
+    "evalTotal": 12247500.0,
+    "buyTotal": 10976754.0,
+    "diff": 1270746.0,
+    "ret": 11.58,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A160580",
+    "name": "TIGER 구리실물",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 60,
+    "evalTotal": 956100.0,
+    "buyTotal": 984600.0,
+    "diff": -28500.0,
+    "ret": -2.89,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A144600",
+    "name": "KODEX 은선물(H)",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 1425,
+    "evalTotal": 13273875.0,
+    "buyTotal": 14907303.0,
+    "diff": -1633428.0,
+    "ret": -10.96,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A396500",
+    "name": "TIGER 반도체TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 116,
+    "evalTotal": 3443460.0,
+    "buyTotal": 5859380.0,
+    "diff": -2415920.0,
+    "ret": -41.23,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A441680",
+    "name": "TIGER 미국나스닥100커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 146,
+    "evalTotal": 1553440.0,
+    "buyTotal": 1494120.0,
+    "diff": 59320.0,
+    "ret": 3.97,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A473330",
+    "name": "SOL 미국30년국채커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 119,
+    "evalTotal": 896665.0,
+    "buyTotal": 1101905.0,
+    "diff": -205240.0,
+    "ret": -18.63,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A475720",
+    "name": "RISE 200위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 780,
+    "evalTotal": 8143200.0,
+    "buyTotal": 9777205.0,
+    "diff": -1634005.0,
+    "ret": -16.71,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A480030",
+    "name": "ACE 미국500데일리타겟커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 771,
+    "evalTotal": 7158735.0,
+    "buyTotal": 7960240.0,
+    "diff": -801505.0,
+    "ret": -10.07,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A483280",
+    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 2047,
+    "evalTotal": 23366505.0,
+    "buyTotal": 23841945.0,
+    "diff": -475440.0,
+    "ret": -1.99,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A486290",
+    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 933,
+    "evalTotal": 9441960.0,
+    "buyTotal": 8956005.0,
+    "diff": 485955.0,
+    "ret": 5.43,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A487230",
+    "name": "KODEX 미국AI전력핵심인프라",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 200,
+    "evalTotal": 3495000.0,
+    "buyTotal": 2503000.0,
+    "diff": 992000.0,
+    "ret": 39.63,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A489030",
+    "name": "PLUS 고배당주위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 342,
+    "evalTotal": 2079360.0,
+    "buyTotal": 3521175.0,
+    "diff": -1441815.0,
+    "ret": -40.95,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A494300",
+    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 559,
+    "evalTotal": 4801810.0,
+    "buyTotal": 5614855.0,
+    "diff": -813045.0,
+    "ret": -14.48,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A498410",
+    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 816,
+    "evalTotal": 8812800.0,
+    "buyTotal": 10455680.0,
+    "diff": -1642880.0,
+    "ret": -15.71,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A0040X0",
+    "name": "SOL 팔란티어미국채커버드콜혼합",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1128,
+    "evalTotal": 10394520.0,
+    "buyTotal": 12666538.0,
+    "diff": -2272018.0,
+    "ret": -17.94,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A0041D0",
+    "name": "KODEX 미국AI소프트웨어TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 666,
+    "evalTotal": 9333990.0,
+    "buyTotal": 9007050.0,
+    "diff": 326940.0,
+    "ret": 3.63,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A0065G0",
+    "name": "KODEX 차이나테크TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 822,
+    "evalTotal": 6366390.0,
+    "buyTotal": 8562225.0,
+    "diff": -2195835.0,
+    "ret": -25.65,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A0162Z0",
+    "name": "RISE 삼성전자SK하이닉스채권혼합50",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 700,
+    "evalTotal": 8386000.0,
+    "buyTotal": 10355000.0,
+    "diff": -1969000.0,
+    "ret": -19.01,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "A0183J0",
+    "name": "TIGER 미국우주테크",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 95,
+    "evalTotal": 611325.0,
+    "buyTotal": 989900.0,
+    "diff": -378575.0,
+    "ret": -38.24,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "1051068",
+    "name": "삼성신종종류형MMF제4호-CP",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 5533680,
+    "evalTotal": 5533680.0,
+    "buyTotal": 5622273.0,
+    "diff": -88593.0,
+    "ret": -1.58,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 B 계좌",
+    "ticker": "1058298",
+    "name": "삼성픽테로보틱스증권자투자신탁H(주식-재간접)-C-Pe",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 1529369,
+    "evalTotal": 5578388.0,
+    "buyTotal": 4900000.0,
+    "diff": 678388.0,
+    "ret": 13.84,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A005930",
+    "name": "삼성전자",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 7,
+    "evalTotal": 1508500.0,
+    "buyTotal": 1370100.0,
+    "diff": 138400.0,
+    "ret": 10.1,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A035420",
+    "name": "NAVER",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 30,
+    "evalTotal": 5400000.0,
+    "buyTotal": 8400000.0,
+    "diff": -3000000.0,
+    "ret": -35.71,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A144600",
+    "name": "KODEX 은선물(H)",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 91,
+    "evalTotal": 847665.0,
+    "buyTotal": 1045330.0,
+    "diff": -197665.0,
+    "ret": -18.91,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A252400",
+    "name": "RISE 200선물레버리지",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 1,
+    "evalTotal": 65300.0,
+    "buyTotal": 156470.0,
+    "diff": -91170.0,
+    "ret": -58.27,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A278470",
+    "name": "에이피알",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 6,
+    "evalTotal": 1953000.0,
+    "buyTotal": 1730000.0,
+    "diff": 223000.0,
+    "ret": 12.89,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A396500",
+    "name": "TIGER 반도체TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 40,
+    "evalTotal": 1187400.0,
+    "buyTotal": 1937825.0,
+    "diff": -750425.0,
+    "ret": -38.73,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A475720",
+    "name": "RISE 200위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 755,
+    "evalTotal": 7882200.0,
+    "buyTotal": 9322772.0,
+    "diff": -1440572.0,
+    "ret": -15.45,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A480030",
+    "name": "ACE 미국500데일리타겟커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 663,
+    "evalTotal": 6155955.0,
+    "buyTotal": 7127464.0,
+    "diff": -971509.0,
+    "ret": -13.63,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A483280",
+    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 268,
+    "evalTotal": 3059220.0,
+    "buyTotal": 3552710.0,
+    "diff": -493490.0,
+    "ret": -13.89,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A0038A0",
+    "name": "KODEX 미국휴머노이드로봇",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 106,
+    "evalTotal": 1542830.0,
+    "buyTotal": 1725556.0,
+    "diff": -182726.0,
+    "ret": -10.59,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A0048K0",
+    "name": "KODEX 차이나휴머노이드로봇",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 140,
+    "evalTotal": 922600.0,
+    "buyTotal": 1694495.0,
+    "diff": -771895.0,
+    "ret": -45.55,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A0117V0",
+    "name": "TIGER 코리아AI전력기기TOP3플러스",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 200,
+    "evalTotal": 2900000.0,
+    "buyTotal": 5355000.0,
+    "diff": -2455000.0,
+    "ret": -45.85,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A0162Z0",
+    "name": "RISE 삼성전자SK하이닉스채권혼합50",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 500,
+    "evalTotal": 5990000.0,
+    "buyTotal": 6729500.0,
+    "diff": -739500.0,
+    "ret": -10.99,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "ISA 계좌",
+    "ticker": "A0183J0",
+    "name": "TIGER 미국우주테크",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 127,
+    "evalTotal": 817245.0,
+    "buyTotal": 1676450.0,
+    "diff": -859205.0,
+    "ret": -51.25,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "1058337",
+    "name": "삼성픽테로보틱스증권자H(주-재간)-Cpe",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 279826,
+    "evalTotal": 1024451.0,
+    "buyTotal": 1000000.0,
+    "diff": 24451.0,
+    "ret": 2.45,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A069500",
+    "name": "KODEX 200",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 135,
+    "evalTotal": 11748375.0,
+    "buyTotal": 8204120.0,
+    "diff": 3544255.0,
+    "ret": 43.2,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A160580",
+    "name": "TIGER 구리실물",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 60,
+    "evalTotal": 945300.0,
+    "buyTotal": 984300.0,
+    "diff": -39000.0,
+    "ret": -3.96,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A396500",
+    "name": "TIGER 반도체TOP10",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 178,
+    "evalTotal": 5147760.0,
+    "buyTotal": 8350005.0,
+    "diff": -3202245.0,
+    "ret": -38.35,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A459580",
+    "name": "KODEX CD금리액티브(합성)",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 33,
+    "evalTotal": 35472030.0,
+    "buyTotal": 35423549.0,
+    "diff": 48481.0,
+    "ret": 0.14,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A473330",
+    "name": "SOL 미국30년국채커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 119,
+    "evalTotal": 902020.0,
+    "buyTotal": 1101905.0,
+    "diff": -199885.0,
+    "ret": -18.14,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A475080",
+    "name": "KODEX 테슬라커버드콜채권혼합액티브",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1648,
+    "evalTotal": 12772000.0,
+    "buyTotal": 15578300.0,
+    "diff": -2806300.0,
+    "ret": -18.01,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A475720",
+    "name": "RISE 200위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1500,
+    "evalTotal": 15405000.0,
+    "buyTotal": 13080000.0,
+    "diff": 2325000.0,
+    "ret": 17.78,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A480030",
+    "name": "ACE 미국S&P500데일리타겟커버드콜(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 7500,
+    "evalTotal": 69562500.0,
+    "buyTotal": 84720336.0,
+    "diff": -15157836.0,
+    "ret": -17.89,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A481180",
+    "name": "SOL 미국AI소프트웨어",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 1408,
+    "evalTotal": 22584320.0,
+    "buyTotal": 18883910.0,
+    "diff": 3700410.0,
+    "ret": 19.6,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A483280",
+    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 2202,
+    "evalTotal": 25091790.0,
+    "buyTotal": 25499710.0,
+    "diff": -407920.0,
+    "ret": -1.6,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A486290",
+    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1826,
+    "evalTotal": 18479120.0,
+    "buyTotal": 17884370.0,
+    "diff": 594750.0,
+    "ret": 3.33,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A487230",
+    "name": "KODEX 미국AI전력핵심인프라",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 300,
+    "evalTotal": 5281500.0,
+    "buyTotal": 4533500.0,
+    "diff": 748000.0,
+    "ret": 16.5,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A494300",
+    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1930,
+    "evalTotal": 16559400.0,
+    "buyTotal": 20770450.0,
+    "diff": -4211050.0,
+    "ret": -20.27,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A498410",
+    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1271,
+    "evalTotal": 13536150.0,
+    "buyTotal": 16258187.0,
+    "diff": -2722037.0,
+    "ret": -16.74,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A000D0",
+    "name": "TIGER 엔비디아미국채커버드콜밸런스(합성)",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 1006,
+    "evalTotal": 8530880.0,
+    "buyTotal": 9988850.0,
+    "diff": -1457970.0,
+    "ret": -14.6,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0038A0",
+    "name": "KODEX 미국휴머노이드로봇",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 455,
+    "evalTotal": 6613425.0,
+    "buyTotal": 6739398.0,
+    "diff": -125973.0,
+    "ret": -1.87,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0040X0",
+    "name": "SOL 팔란티어미국채커버드콜혼합",
+    "type": "COVERED",
+    "typeLabel": "커버드콜",
+    "qty": 432,
+    "evalTotal": 3978720.0,
+    "buyTotal": 4842369.0,
+    "diff": -863649.0,
+    "ret": -17.84,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0048K0",
+    "name": "KODEX 차이나휴머노이드로봇",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 726,
+    "evalTotal": 4733520.0,
+    "buyTotal": 7425890.0,
+    "diff": -2692370.0,
+    "ret": -36.26,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0117V0",
+    "name": "TIGER 코리아AI전력기기TOP3플러스",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 137,
+    "evalTotal": 1935125.0,
+    "buyTotal": 2242861.0,
+    "diff": -307736.0,
+    "ret": -13.72,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0162Z0",
+    "name": "RISE 삼성전자SK하이닉스채권혼합50",
+    "type": "BOND",
+    "typeLabel": "채권/안전",
+    "qty": 3687,
+    "evalTotal": 43912170.0,
+    "buyTotal": 52253659.0,
+    "diff": -8341489.0,
+    "ret": -15.96,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A0204D0",
+    "name": "KODEX 현대차로보틱스밸류체인TOP3플러스",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 400,
+    "evalTotal": 1988000.0,
+    "buyTotal": 2168000.0,
+    "diff": -180000.0,
+    "ret": -8.3,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  },
+  {
+    "account": "연금 DC 계좌",
+    "ticker": "A00001",
+    "name": "현금성자산(삼성증권)",
+    "type": "INDEX",
+    "typeLabel": "지수/성장",
+    "qty": 10940872,
+    "evalTotal": 10940872.0,
+    "buyTotal": 10940872.0,
+    "diff": 0.0,
+    "ret": 0.0,
+    "targetUp": 15.0,
+    "targetDown": -15.0
+  }
+];
+  /* __END_HOLDINGS_DATA__ */
+
+  // 숫자 파싱 헬퍼
+  function parseWon(str) {
+    if (typeof str === 'number') return str;
+    const cleaned = String(str || '0').replace(/[^0-9.-]/g, '');
+    return parseFloat(cleaned) || 0;
+  }
 
   const divTreeState = {};
   divMatrixAccounts.forEach(a => { divTreeState[a.id] = false; });
@@ -1046,12 +2278,21 @@
     const tbody = document.getElementById("divHMatrixBody");
     const tfoot = document.getElementById("divHMatrixFooter");
     let mGrand = new Array(12).fill(0);
+    let totPrincipal = 0, totEval = 0, totBuy = 0, totDivAll = 0, totD24 = 0, totD25 = 0, totD26 = 0;
     let html = "";
 
     divMatrixAccounts.forEach(acc => {
-      acc.monthly.forEach((v, idx) => { mGrand[idx] += v; });
-      const isNoDivUp = !acc.retNoDiv.includes('-');
-      const isCumUp = !acc.retCum.includes('-');
+      acc.monthly.forEach((v, idx) => { mGrand[idx] += (Number(v) || 0); });
+      totPrincipal += parseWon(acc.principal);
+      totEval += parseWon(acc.evalCum);
+      totBuy += parseWon(acc.buyCum);
+      totDivAll += parseWon(acc.divTotal);
+      totD24 += parseWon(acc.d24);
+      totD25 += parseWon(acc.d25);
+      totD26 += parseWon(acc.d26);
+
+      const isNoDivUp = !String(acc.retNoDiv).includes('-');
+      const isCumUp = !String(acc.retCum).includes('-');
 
       html += `
         <tr class="acc-parent-row" onclick="toggleDivTreeRow('${acc.id}')" title="클릭하여 ${acc.name} 세부 ETF 펼치기">
@@ -1071,16 +2312,16 @@
           <td class="col-summary-item" style="font-weight:700; color:#facc15; border-right:2px solid #38bdf8;">${acc.d26}</td>
           ${acc.monthly.map((v, idx) => `
             <td class="col-month-item ${idx === 10 ? 'current-month-col' : ''}" style="${idx === 10 ? 'font-weight:800; color:var(--accent-blue); background:rgba(56,189,248,0.08);' : ''}">
-              ${v > 0 ? '₩ ' + v.toLocaleString() : `<span style="color:#475569;">-</span>`}
+              ${v > 0 ? '₩ ' + Number(v).toLocaleString() : `<span style="color:#475569;">-</span>`}
             </td>
           `).join("")}
           <td class="col-month-item cell-annual-sum" style="font-weight:800; color:var(--accent-green);">${acc.d26}</td>
         </tr>
       `;
 
-      acc.etfs.forEach(etf => {
-        const isEtfNoDivUp = !etf.retNoDiv.includes('-');
-        const isEtfCumUp = !etf.retCum.includes('-');
+      (acc.etfs || []).forEach(etf => {
+        const isEtfNoDivUp = !String(etf.retNoDiv).includes('-');
+        const isEtfCumUp = !String(etf.retCum).includes('-');
 
         html += `
           <tr class="child-etf-row tree-child-${acc.id}" style="display:none; background:#0c1322;">
@@ -1095,9 +2336,9 @@
             <td class="col-summary-item" style="color:#64748b;">${etf.d24}</td>
             <td class="col-summary-item" style="color:#64748b;">${etf.d25}</td>
             <td class="col-summary-item" style="font-weight:600; color:#cbd5e1; border-right:2px solid #38bdf8;">${etf.d26}</td>
-            ${etf.monthly.map((v, idx) => `
+            ${(etf.monthly || []).map((v, idx) => `
               <td class="col-month-item ${idx === 10 ? 'current-month-col' : ''}">
-                ${v > 0 ? '₩ ' + v.toLocaleString() : `<span style="color:#475569;">-</span>`}
+                ${v > 0 ? '₩ ' + Number(v).toLocaleString() : `<span style="color:#475569;">-</span>`}
               </td>
             `).join("")}
             <td class="col-month-item" style="font-weight:600; color:#cbd5e1;">${etf.d26}</td>
@@ -1108,1145 +2349,55 @@
 
     tbody.innerHTML = html;
 
-    const d26Grand = mGrand.slice(0, 11).reduce((a, b) => a + b, 0);
+    const grandNoDivRet = totBuy > 0 ? ((totEval - totBuy) / totBuy * 100) : 0;
+    const grandDivYield = totBuy > 0 ? (totDivAll / totBuy * 100) : 0;
+    const grandCumRet = grandNoDivRet + grandDivYield;
+
     tfoot.innerHTML = `
       <tr style="background:#0d1527; font-weight:800; border-top:2px solid var(--border-color);">
         <td class="cell-acc-name" style="color:var(--accent-blue); font-size:0.95rem;">총 합계</td>
-        <td class="col-summary-item" style="color:#f1f5f9; font-size:0.9rem;">₩ 624,513,855</td>
-        <td class="col-summary-item" style="color:#f43f5e; font-size:0.9rem;">-9.60%</td>
-        <td class="col-summary-item" style="color:#38bdf8; font-size:0.9rem;">+2.91%</td>
-        <td class="col-summary-item" style="color:#f43f5e; font-size:0.95rem; background:rgba(16,185,129,0.12);">-6.69%</td>
-        <td class="col-summary-item" style="color:#38bdf8; font-size:0.9rem;">₩ 564,565,177</td>
-        <td class="col-summary-item" style="color:#cbd5e1; font-size:0.9rem;">₩ 624,513,855</td>
-        <td class="col-summary-item" style="color:#facc15; font-size:0.95rem; border-right:1px solid #30363d;">₩ 18,164,298</td>
-        <td class="col-summary-item" style="color:#94a3b8;">₩ 951,637</td>
-        <td class="col-summary-item" style="color:#94a3b8;">₩ 3,070,645</td>
-        <td class="col-summary-item" style="color:#facc15; font-weight:800; border-right:2px solid #38bdf8;">₩ ${d26Grand.toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#f1f5f9; font-size:0.9rem;">₩ ${Math.round(totPrincipal).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:${grandNoDivRet >= 0 ? '#10b981' : '#f43f5e'}; font-size:0.9rem;">${grandNoDivRet >= 0 ? '+' : ''}${grandNoDivRet.toFixed(2)}%</td>
+        <td class="col-summary-item" style="color:#38bdf8; font-size:0.9rem;">+${grandDivYield.toFixed(2)}%</td>
+        <td class="col-summary-item" style="color:${grandCumRet >= 0 ? '#10b981' : '#f43f5e'}; font-size:0.95rem; background:rgba(16,185,129,0.12);">${grandCumRet >= 0 ? '+' : ''}${grandCumRet.toFixed(2)}%</td>
+        <td class="col-summary-item" style="color:#38bdf8; font-size:0.9rem;">₩ ${Math.round(totEval).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#cbd5e1; font-size:0.9rem;">₩ ${Math.round(totBuy).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#facc15; font-size:0.95rem; border-right:1px solid #30363d;">₩ ${Math.round(totDivAll).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#94a3b8;">₩ ${Math.round(totD24).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#94a3b8;">₩ ${Math.round(totD25).toLocaleString()}</td>
+        <td class="col-summary-item" style="color:#facc15; font-weight:800; border-right:2px solid #38bdf8;">₩ ${Math.round(totD26).toLocaleString()}</td>
         ${mGrand.map((val, idx) => `
           <td class="col-month-item ${idx === 10 ? 'current-month-col' : ''}" style="color:${idx === 10 ? 'var(--accent-blue)' : '#f8fafc'}; font-weight:800; ${idx === 10 ? 'background:rgba(56,189,248,0.12);' : ''}">
-            ₩ ${val.toLocaleString()}
+            ₩ ${Math.round(val).toLocaleString()}
           </td>
         `).join("")}
         <td class="col-month-item cell-annual-sum" style="font-size:1.05rem; color:var(--accent-green);">
-          ₩ ${d26Grand.toLocaleString()}
+          ₩ ${Math.round(totD26).toLocaleString()}
         </td>
       </tr>
     `;
 
+    // 상단 3개월(9~11월) 및 11월 분배금 카드도 동적 동기화
+    const recent3m = mGrand[8] + mGrand[9] + mGrand[10];
+    const el3m = document.getElementById("sum3mDivVal");
+    const el3mSub = document.getElementById("sum3mDivSub");
+    const elCurM = document.getElementById("sumCurMonthVal");
+    const elRebalAvg = document.getElementById("rebalAvgDiv");
+    if (el3m) el3m.textContent = `₩ ${Math.round(recent3m).toLocaleString()}`;
+    if (el3mSub) el3mSub.textContent = `월평균 약 ${Math.round(recent3m / 3).toLocaleString()}원 현금흐름`;
+    if (elCurM) elCurM.textContent = `₩ ${Math.round(mGrand[10]).toLocaleString()}`;
+    if (elRebalAvg) elRebalAvg.textContent = `₩ ${Math.round(recent3m / 3).toLocaleString()}`;
+
     switchDivViewMode(currentDivViewMode);
   }
 
-  const holdingsData = [
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A161510",
-    "name": "PLUS 고배당주",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 75,
-    "evalTotal": 1579125.0,
-    "buyTotal": 1749870.0,
-    "diff": -170745.0,
-    "ret": -9.76,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 12,
-    "evalTotal": 165900.0,
-    "buyTotal": 196920.0,
-    "diff": -31020.0,
-    "ret": -15.75,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 39,
-    "evalTotal": 951990.0,
-    "buyTotal": 1992545.0,
-    "diff": -1040555.0,
-    "ret": -52.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A441680",
-    "name": "TIGER 미국나스닥100커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 200,
-    "evalTotal": 1884000.0,
-    "buyTotal": 2090000.0,
-    "diff": -206000.0,
-    "ret": -9.86,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 10,
-    "evalTotal": 74750.0,
-    "buyTotal": 93450.0,
-    "diff": -18700.0,
-    "ret": -20.01,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 521,
-    "evalTotal": 4636900.0,
-    "buyTotal": 5749886.0,
-    "diff": -1112986.0,
-    "ret": -19.36,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 549,
-    "evalTotal": 4619835.0,
-    "buyTotal": 5739560.0,
-    "diff": -1119725.0,
-    "ret": -19.51,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 558,
-    "evalTotal": 5284260.0,
-    "buyTotal": 6232990.0,
-    "diff": -948730.0,
-    "ret": -15.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A483290",
-    "name": "KODEX 미국배당다우존스타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 38,
-    "evalTotal": 381900.0,
-    "buyTotal": 343710.0,
-    "diff": 38190.0,
-    "ret": 11.11,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 322,
-    "evalTotal": 2859360.0,
-    "buyTotal": 3146400.0,
-    "diff": -287040.0,
-    "ret": -9.12,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 67,
-    "evalTotal": 915555.0,
-    "buyTotal": 884460.0,
-    "diff": 31095.0,
-    "ret": 3.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A489030",
-    "name": "PLUS 고배당주위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 69,
-    "evalTotal": 380880.0,
-    "buyTotal": 711975.0,
-    "diff": -331095.0,
-    "ret": -46.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 184,
-    "evalTotal": 1356080.0,
-    "buyTotal": 1842240.0,
-    "diff": -486160.0,
-    "ret": -26.39,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 116,
-    "evalTotal": 1158260.0,
-    "buyTotal": 1444790.0,
-    "diff": -286530.0,
-    "ret": -19.83,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 144,
-    "evalTotal": 1249920.0,
-    "buyTotal": 1614213.0,
-    "diff": -364293.0,
-    "ret": -22.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0047A0",
-    "name": "TIGER 차이나테크TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 127,
-    "evalTotal": 1341120.0,
-    "buyTotal": 1589370.0,
-    "diff": -248250.0,
-    "ret": -15.62,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0047R0",
-    "name": "RISE 팔란티어고정테크100",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 122,
-    "evalTotal": 1671400.0,
-    "buyTotal": 1680380.0,
-    "diff": -8980.0,
-    "ret": -0.53,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 22,
-    "evalTotal": 156310.0,
-    "buyTotal": 192060.0,
-    "diff": -35750.0,
-    "ret": -18.61,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0052D0",
-    "name": "TIGER 코리아배당다우존스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 124,
-    "evalTotal": 1665320.0,
-    "buyTotal": 1782980.0,
-    "diff": -117660.0,
-    "ret": -6.6,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 100,
-    "evalTotal": 1116500.0,
-    "buyTotal": 1467500.0,
-    "diff": -351000.0,
-    "ret": -23.92,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "1051068",
-    "name": "삼성신종종류형MMF제4호-CP",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 3167557,
-    "evalTotal": 3167557.0,
-    "buyTotal": 3213190.0,
-    "diff": -45633.0,
-    "ret": -1.42,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A069500",
-    "name": "KODEX 200",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 138,
-    "evalTotal": 10585290.0,
-    "buyTotal": 10976754.0,
-    "diff": -391464.0,
-    "ret": -3.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 60,
-    "evalTotal": 829500.0,
-    "buyTotal": 984600.0,
-    "diff": -155100.0,
-    "ret": -15.75,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A144600",
-    "name": "KODEX 은선물(H)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1425,
-    "evalTotal": 10103250.0,
-    "buyTotal": 14907303.0,
-    "diff": -4804053.0,
-    "ret": -32.23,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 116,
-    "evalTotal": 2831560.0,
-    "buyTotal": 5859380.0,
-    "diff": -3027820.0,
-    "ret": -51.67,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A441680",
-    "name": "TIGER 미국나스닥100커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 146,
-    "evalTotal": 1375320.0,
-    "buyTotal": 1494120.0,
-    "diff": -118800.0,
-    "ret": -7.95,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 119,
-    "evalTotal": 889525.0,
-    "buyTotal": 1101905.0,
-    "diff": -212380.0,
-    "ret": -19.27,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 780,
-    "evalTotal": 6942000.0,
-    "buyTotal": 9777205.0,
-    "diff": -2835205.0,
-    "ret": -29.0,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 771,
-    "evalTotal": 6487965.0,
-    "buyTotal": 7960240.0,
-    "diff": -1472275.0,
-    "ret": -18.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 2047,
-    "evalTotal": 19385090.0,
-    "buyTotal": 23841945.0,
-    "diff": -4456855.0,
-    "ret": -18.69,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 933,
-    "evalTotal": 8285040.0,
-    "buyTotal": 8956005.0,
-    "diff": -670965.0,
-    "ret": -7.49,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 200,
-    "evalTotal": 2733000.0,
-    "buyTotal": 2503000.0,
-    "diff": 230000.0,
-    "ret": 9.19,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A489030",
-    "name": "PLUS 고배당주위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 342,
-    "evalTotal": 1887840.0,
-    "buyTotal": 3521175.0,
-    "diff": -1633335.0,
-    "ret": -46.39,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 559,
-    "evalTotal": 4119830.0,
-    "buyTotal": 5614855.0,
-    "diff": -1495025.0,
-    "ret": -26.63,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 816,
-    "evalTotal": 8147760.0,
-    "buyTotal": 10455680.0,
-    "diff": -2307920.0,
-    "ret": -22.07,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1128,
-    "evalTotal": 9791040.0,
-    "buyTotal": 12666538.0,
-    "diff": -2875498.0,
-    "ret": -22.7,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0041D0",
-    "name": "KODEX 미국AI소프트웨어TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 666,
-    "evalTotal": 7852140.0,
-    "buyTotal": 9007050.0,
-    "diff": -1154910.0,
-    "ret": -12.82,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0065G0",
-    "name": "KODEX 차이나테크TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 822,
-    "evalTotal": 5975940.0,
-    "buyTotal": 8562225.0,
-    "diff": -2586285.0,
-    "ret": -30.21,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 700,
-    "evalTotal": 7815500.0,
-    "buyTotal": 10355000.0,
-    "diff": -2539500.0,
-    "ret": -24.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0183J0",
-    "name": "TIGER 미국우주테크",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 95,
-    "evalTotal": 520125.0,
-    "buyTotal": 989900.0,
-    "diff": -469775.0,
-    "ret": -47.46,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "1051068",
-    "name": "삼성신종종류형MMF제4호-CP",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 5533680,
-    "evalTotal": 5533680.0,
-    "buyTotal": 5622273.0,
-    "diff": -88593.0,
-    "ret": -1.58,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "1058298",
-    "name": "삼성픽테로보틱스증권자투자신탁H(주식-재간접)-C-Pe",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1529369,
-    "evalTotal": 5578388.0,
-    "buyTotal": 4900000.0,
-    "diff": 678388.0,
-    "ret": 13.84,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A005930",
-    "name": "삼성전자",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 7,
-    "evalTotal": 1256500.0,
-    "buyTotal": 1370100.0,
-    "diff": -113600.0,
-    "ret": -8.29,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A035420",
-    "name": "NAVER",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 30,
-    "evalTotal": 4920000.0,
-    "buyTotal": 8400000.0,
-    "diff": -3480000.0,
-    "ret": -41.43,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A144600",
-    "name": "KODEX 은선물(H)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 91,
-    "evalTotal": 645190.0,
-    "buyTotal": 1045330.0,
-    "diff": -400140.0,
-    "ret": -38.28,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A252400",
-    "name": "RISE 200선물레버리지",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1,
-    "evalTotal": 46200.0,
-    "buyTotal": 156470.0,
-    "diff": -110270.0,
-    "ret": -70.47,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A278470",
-    "name": "에이피알",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 6,
-    "evalTotal": 1797000.0,
-    "buyTotal": 1730000.0,
-    "diff": 67000.0,
-    "ret": 3.87,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 40,
-    "evalTotal": 976400.0,
-    "buyTotal": 1937825.0,
-    "diff": -961425.0,
-    "ret": -49.61,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 755,
-    "evalTotal": 6719500.0,
-    "buyTotal": 9322772.0,
-    "diff": -2603272.0,
-    "ret": -27.92,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 663,
-    "evalTotal": 5579145.0,
-    "buyTotal": 7127464.0,
-    "diff": -1548319.0,
-    "ret": -21.72,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 268,
-    "evalTotal": 2537960.0,
-    "buyTotal": 3552710.0,
-    "diff": -1014750.0,
-    "ret": -28.56,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0038A0",
-    "name": "KODEX 미국휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 106,
-    "evalTotal": 1542830.0,
-    "buyTotal": 1725556.0,
-    "diff": -182726.0,
-    "ret": -10.59,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 140,
-    "evalTotal": 994700.0,
-    "buyTotal": 1694495.0,
-    "diff": -699795.0,
-    "ret": -41.3,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0117V0",
-    "name": "TIGER 코리아AI전력기기TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 200,
-    "evalTotal": 2314000.0,
-    "buyTotal": 5355000.0,
-    "diff": -3041000.0,
-    "ret": -56.79,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 500,
-    "evalTotal": 5582500.0,
-    "buyTotal": 6729500.0,
-    "diff": -1147000.0,
-    "ret": -17.04,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0183J0",
-    "name": "TIGER 미국우주테크",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 127,
-    "evalTotal": 695325.0,
-    "buyTotal": 1676450.0,
-    "diff": -981125.0,
-    "ret": -58.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "1058337",
-    "name": "삼성픽테로보틱스증권자H(주-재간)-Cpe",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 279826,
-    "evalTotal": 1024451.0,
-    "buyTotal": 1000000.0,
-    "diff": 24451.0,
-    "ret": 2.45,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A069500",
-    "name": "KODEX 200",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 135,
-    "evalTotal": 10355175.0,
-    "buyTotal": 8204120.0,
-    "diff": 2151055.0,
-    "ret": 26.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 60,
-    "evalTotal": 829500.0,
-    "buyTotal": 984300.0,
-    "diff": -154800.0,
-    "ret": -15.73,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 178,
-    "evalTotal": 4344980.0,
-    "buyTotal": 8350005.0,
-    "diff": -4005025.0,
-    "ret": -47.96,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A459580",
-    "name": "KODEX CD금리액티브(합성)",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 33,
-    "evalTotal": 35408010.0,
-    "buyTotal": 35423549.0,
-    "diff": -15539.0,
-    "ret": -0.04,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 119,
-    "evalTotal": 889525.0,
-    "buyTotal": 1101905.0,
-    "diff": -212380.0,
-    "ret": -19.27,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A475080",
-    "name": "KODEX 테슬라커버드콜채권혼합액티브",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1648,
-    "evalTotal": 12739040.0,
-    "buyTotal": 15578300.0,
-    "diff": -2839260.0,
-    "ret": -18.23,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1500,
-    "evalTotal": 13350000.0,
-    "buyTotal": 13080000.0,
-    "diff": 270000.0,
-    "ret": 2.06,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국S&P500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 7500,
-    "evalTotal": 63112500.0,
-    "buyTotal": 84720336.0,
-    "diff": -21607836.0,
-    "ret": -25.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A481180",
-    "name": "SOL 미국AI소프트웨어",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1408,
-    "evalTotal": 19655680.0,
-    "buyTotal": 18883910.0,
-    "diff": 771770.0,
-    "ret": 4.09,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 2202,
-    "evalTotal": 20852940.0,
-    "buyTotal": 25499710.0,
-    "diff": -4646770.0,
-    "ret": -18.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1826,
-    "evalTotal": 16214880.0,
-    "buyTotal": 17884370.0,
-    "diff": -1669490.0,
-    "ret": -9.33,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 300,
-    "evalTotal": 4099500.0,
-    "buyTotal": 4533500.0,
-    "diff": -434000.0,
-    "ret": -9.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1930,
-    "evalTotal": 14224100.0,
-    "buyTotal": 20770450.0,
-    "diff": -6546350.0,
-    "ret": -31.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1271,
-    "evalTotal": 12690935.0,
-    "buyTotal": 16258187.0,
-    "diff": -3567252.0,
-    "ret": -21.94,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A000D0",
-    "name": "TIGER 엔비디아미국채커버드콜밸런스(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1006,
-    "evalTotal": 8530880.0,
-    "buyTotal": 9988850.0,
-    "diff": -1457970.0,
-    "ret": -14.6,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0038A0",
-    "name": "KODEX 미국휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 455,
-    "evalTotal": 6613425.0,
-    "buyTotal": 6739398.0,
-    "diff": -125973.0,
-    "ret": -1.87,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 432,
-    "evalTotal": 3749760.0,
-    "buyTotal": 4842369.0,
-    "diff": -1092609.0,
-    "ret": -22.56,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 726,
-    "evalTotal": 5158230.0,
-    "buyTotal": 7425890.0,
-    "diff": -2267660.0,
-    "ret": -30.54,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0117V0",
-    "name": "TIGER 코리아AI전력기기TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 137,
-    "evalTotal": 1585090.0,
-    "buyTotal": 2242861.0,
-    "diff": -657771.0,
-    "ret": -29.33,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 3687,
-    "evalTotal": 41165355.0,
-    "buyTotal": 52253659.0,
-    "diff": -11088304.0,
-    "ret": -21.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0204D0",
-    "name": "KODEX 현대차로보틱스밸류체인TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 400,
-    "evalTotal": 1912000.0,
-    "buyTotal": 2168000.0,
-    "diff": -256000.0,
-    "ret": -11.81,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A00001",
-    "name": "현금성자산(삼성증권)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 10940872,
-    "evalTotal": 10940872.0,
-    "buyTotal": 10940872.0,
-    "diff": 0.0,
-    "ret": 0.0,
-    "targetUp": 15.0,
-    "targetDown": -15.0
+  const STORAGE_KEY_EDITS = "fortepark_etf_user_edits_v3";
+  let userEdits = {};
+  try {
+    userEdits = JSON.parse(localStorage.getItem(STORAGE_KEY_EDITS) || "{}");
+  } catch (e) {
+    userEdits = {};
   }
-];
-
-  const STORAGE_KEY_EDITS = "fortepark_etf_user_edits_v2";
-  let userEdits = JSON.parse(localStorage.getItem(STORAGE_KEY_EDITS) || "{}");
 
   holdingsData.forEach(row => {
     row._origQty = row.qty;
@@ -2267,7 +2418,7 @@
     const diff = evalTotal - buyTotal;
     const ret = buyTotal > 0 ? (diff / buyTotal * 100) : 0;
 
-    const targetUp = saved.up !== undefined ? saved.up : (row.targetUp !== undefined ? row.targetUp : 15);
+    const targetUp = saved.up !== undefined ? saved.up : (row.targetUp !== undefined ? Math.abs(row.targetUp) : 15);
     const targetDown = saved.down !== undefined ? saved.down : (row.targetDown !== undefined ? Math.abs(row.targetDown) : 15);
 
     return {
@@ -2326,7 +2477,7 @@
     renderHoldingsTable();
   }
 
-  function exportHoldingsJson() {
+  function openExportModal() {
     const updatedList = holdingsData.map(raw => {
       const c = getComputedRow(raw);
       return {
@@ -2344,1120 +2495,29 @@
         targetDown: -Math.abs(c.targetDown)
       };
     });
-    const jsonText = `const holdingsData = ${JSON.stringify(updatedList, null, 2)};`;
-    navigator.clipboard.writeText(jsonText).then(() => {
-      alert("📋 수정된 수량 및 목표치가 반영된 holdingsData 코드가 클립보드에 복사되었습니다!\n\nGitHub의 index.html 내 const holdingsData = [
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A161510",
-    "name": "PLUS 고배당주",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 75,
-    "evalTotal": 1579125.0,
-    "buyTotal": 1749870.0,
-    "diff": -170745.0,
-    "ret": -9.76,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 12,
-    "evalTotal": 165900.0,
-    "buyTotal": 196920.0,
-    "diff": -31020.0,
-    "ret": -15.75,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 39,
-    "evalTotal": 951990.0,
-    "buyTotal": 1992545.0,
-    "diff": -1040555.0,
-    "ret": -52.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A441680",
-    "name": "TIGER 미국나스닥100커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 200,
-    "evalTotal": 1884000.0,
-    "buyTotal": 2090000.0,
-    "diff": -206000.0,
-    "ret": -9.86,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 10,
-    "evalTotal": 74750.0,
-    "buyTotal": 93450.0,
-    "diff": -18700.0,
-    "ret": -20.01,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 521,
-    "evalTotal": 4636900.0,
-    "buyTotal": 5749886.0,
-    "diff": -1112986.0,
-    "ret": -19.36,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 549,
-    "evalTotal": 4619835.0,
-    "buyTotal": 5739560.0,
-    "diff": -1119725.0,
-    "ret": -19.51,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 558,
-    "evalTotal": 5284260.0,
-    "buyTotal": 6232990.0,
-    "diff": -948730.0,
-    "ret": -15.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A483290",
-    "name": "KODEX 미국배당다우존스타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 38,
-    "evalTotal": 381900.0,
-    "buyTotal": 343710.0,
-    "diff": 38190.0,
-    "ret": 11.11,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 322,
-    "evalTotal": 2859360.0,
-    "buyTotal": 3146400.0,
-    "diff": -287040.0,
-    "ret": -9.12,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 67,
-    "evalTotal": 915555.0,
-    "buyTotal": 884460.0,
-    "diff": 31095.0,
-    "ret": 3.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A489030",
-    "name": "PLUS 고배당주위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 69,
-    "evalTotal": 380880.0,
-    "buyTotal": 711975.0,
-    "diff": -331095.0,
-    "ret": -46.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 184,
-    "evalTotal": 1356080.0,
-    "buyTotal": 1842240.0,
-    "diff": -486160.0,
-    "ret": -26.39,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 116,
-    "evalTotal": 1158260.0,
-    "buyTotal": 1444790.0,
-    "diff": -286530.0,
-    "ret": -19.83,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 144,
-    "evalTotal": 1249920.0,
-    "buyTotal": 1614213.0,
-    "diff": -364293.0,
-    "ret": -22.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0047A0",
-    "name": "TIGER 차이나테크TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 127,
-    "evalTotal": 1341120.0,
-    "buyTotal": 1589370.0,
-    "diff": -248250.0,
-    "ret": -15.62,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0047R0",
-    "name": "RISE 팔란티어고정테크100",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 122,
-    "evalTotal": 1671400.0,
-    "buyTotal": 1680380.0,
-    "diff": -8980.0,
-    "ret": -0.53,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 22,
-    "evalTotal": 156310.0,
-    "buyTotal": 192060.0,
-    "diff": -35750.0,
-    "ret": -18.61,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0052D0",
-    "name": "TIGER 코리아배당다우존스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 124,
-    "evalTotal": 1665320.0,
-    "buyTotal": 1782980.0,
-    "diff": -117660.0,
-    "ret": -6.6,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 100,
-    "evalTotal": 1116500.0,
-    "buyTotal": 1467500.0,
-    "diff": -351000.0,
-    "ret": -23.92,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 A 계좌",
-    "ticker": "1051068",
-    "name": "삼성신종종류형MMF제4호-CP",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 3167557,
-    "evalTotal": 3167557.0,
-    "buyTotal": 3213190.0,
-    "diff": -45633.0,
-    "ret": -1.42,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A069500",
-    "name": "KODEX 200",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 138,
-    "evalTotal": 10585290.0,
-    "buyTotal": 10976754.0,
-    "diff": -391464.0,
-    "ret": -3.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 60,
-    "evalTotal": 829500.0,
-    "buyTotal": 984600.0,
-    "diff": -155100.0,
-    "ret": -15.75,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A144600",
-    "name": "KODEX 은선물(H)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1425,
-    "evalTotal": 10103250.0,
-    "buyTotal": 14907303.0,
-    "diff": -4804053.0,
-    "ret": -32.23,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 116,
-    "evalTotal": 2831560.0,
-    "buyTotal": 5859380.0,
-    "diff": -3027820.0,
-    "ret": -51.67,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A441680",
-    "name": "TIGER 미국나스닥100커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 146,
-    "evalTotal": 1375320.0,
-    "buyTotal": 1494120.0,
-    "diff": -118800.0,
-    "ret": -7.95,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 119,
-    "evalTotal": 889525.0,
-    "buyTotal": 1101905.0,
-    "diff": -212380.0,
-    "ret": -19.27,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 780,
-    "evalTotal": 6942000.0,
-    "buyTotal": 9777205.0,
-    "diff": -2835205.0,
-    "ret": -29.0,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 771,
-    "evalTotal": 6487965.0,
-    "buyTotal": 7960240.0,
-    "diff": -1472275.0,
-    "ret": -18.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 2047,
-    "evalTotal": 19385090.0,
-    "buyTotal": 23841945.0,
-    "diff": -4456855.0,
-    "ret": -18.69,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 933,
-    "evalTotal": 8285040.0,
-    "buyTotal": 8956005.0,
-    "diff": -670965.0,
-    "ret": -7.49,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 200,
-    "evalTotal": 2733000.0,
-    "buyTotal": 2503000.0,
-    "diff": 230000.0,
-    "ret": 9.19,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A489030",
-    "name": "PLUS 고배당주위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 342,
-    "evalTotal": 1887840.0,
-    "buyTotal": 3521175.0,
-    "diff": -1633335.0,
-    "ret": -46.39,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 559,
-    "evalTotal": 4119830.0,
-    "buyTotal": 5614855.0,
-    "diff": -1495025.0,
-    "ret": -26.63,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 816,
-    "evalTotal": 8147760.0,
-    "buyTotal": 10455680.0,
-    "diff": -2307920.0,
-    "ret": -22.07,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1128,
-    "evalTotal": 9791040.0,
-    "buyTotal": 12666538.0,
-    "diff": -2875498.0,
-    "ret": -22.7,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0041D0",
-    "name": "KODEX 미국AI소프트웨어TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 666,
-    "evalTotal": 7852140.0,
-    "buyTotal": 9007050.0,
-    "diff": -1154910.0,
-    "ret": -12.82,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0065G0",
-    "name": "KODEX 차이나테크TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 822,
-    "evalTotal": 5975940.0,
-    "buyTotal": 8562225.0,
-    "diff": -2586285.0,
-    "ret": -30.21,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 700,
-    "evalTotal": 7815500.0,
-    "buyTotal": 10355000.0,
-    "diff": -2539500.0,
-    "ret": -24.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "A0183J0",
-    "name": "TIGER 미국우주테크",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 95,
-    "evalTotal": 520125.0,
-    "buyTotal": 989900.0,
-    "diff": -469775.0,
-    "ret": -47.46,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "1051068",
-    "name": "삼성신종종류형MMF제4호-CP",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 5533680,
-    "evalTotal": 5533680.0,
-    "buyTotal": 5622273.0,
-    "diff": -88593.0,
-    "ret": -1.58,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 B 계좌",
-    "ticker": "1058298",
-    "name": "삼성픽테로보틱스증권자투자신탁H(주식-재간접)-C-Pe",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1529369,
-    "evalTotal": 5578388.0,
-    "buyTotal": 4900000.0,
-    "diff": 678388.0,
-    "ret": 13.84,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A005930",
-    "name": "삼성전자",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 7,
-    "evalTotal": 1256500.0,
-    "buyTotal": 1370100.0,
-    "diff": -113600.0,
-    "ret": -8.29,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A035420",
-    "name": "NAVER",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 30,
-    "evalTotal": 4920000.0,
-    "buyTotal": 8400000.0,
-    "diff": -3480000.0,
-    "ret": -41.43,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A144600",
-    "name": "KODEX 은선물(H)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 91,
-    "evalTotal": 645190.0,
-    "buyTotal": 1045330.0,
-    "diff": -400140.0,
-    "ret": -38.28,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A252400",
-    "name": "RISE 200선물레버리지",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1,
-    "evalTotal": 46200.0,
-    "buyTotal": 156470.0,
-    "diff": -110270.0,
-    "ret": -70.47,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A278470",
-    "name": "에이피알",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 6,
-    "evalTotal": 1797000.0,
-    "buyTotal": 1730000.0,
-    "diff": 67000.0,
-    "ret": 3.87,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 40,
-    "evalTotal": 976400.0,
-    "buyTotal": 1937825.0,
-    "diff": -961425.0,
-    "ret": -49.61,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 755,
-    "evalTotal": 6719500.0,
-    "buyTotal": 9322772.0,
-    "diff": -2603272.0,
-    "ret": -27.92,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 663,
-    "evalTotal": 5579145.0,
-    "buyTotal": 7127464.0,
-    "diff": -1548319.0,
-    "ret": -21.72,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 268,
-    "evalTotal": 2537960.0,
-    "buyTotal": 3552710.0,
-    "diff": -1014750.0,
-    "ret": -28.56,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0038A0",
-    "name": "KODEX 미국휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 106,
-    "evalTotal": 1542830.0,
-    "buyTotal": 1725556.0,
-    "diff": -182726.0,
-    "ret": -10.59,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 140,
-    "evalTotal": 994700.0,
-    "buyTotal": 1694495.0,
-    "diff": -699795.0,
-    "ret": -41.3,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0117V0",
-    "name": "TIGER 코리아AI전력기기TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 200,
-    "evalTotal": 2314000.0,
-    "buyTotal": 5355000.0,
-    "diff": -3041000.0,
-    "ret": -56.79,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 500,
-    "evalTotal": 5582500.0,
-    "buyTotal": 6729500.0,
-    "diff": -1147000.0,
-    "ret": -17.04,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "ISA 계좌",
-    "ticker": "A0183J0",
-    "name": "TIGER 미국우주테크",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 127,
-    "evalTotal": 695325.0,
-    "buyTotal": 1676450.0,
-    "diff": -981125.0,
-    "ret": -58.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "1058337",
-    "name": "삼성픽테로보틱스증권자H(주-재간)-Cpe",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 279826,
-    "evalTotal": 1024451.0,
-    "buyTotal": 1000000.0,
-    "diff": 24451.0,
-    "ret": 2.45,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A069500",
-    "name": "KODEX 200",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 135,
-    "evalTotal": 10355175.0,
-    "buyTotal": 8204120.0,
-    "diff": 2151055.0,
-    "ret": 26.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A160580",
-    "name": "TIGER 구리실물",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 60,
-    "evalTotal": 829500.0,
-    "buyTotal": 984300.0,
-    "diff": -154800.0,
-    "ret": -15.73,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A396500",
-    "name": "TIGER 반도체TOP10",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 178,
-    "evalTotal": 4344980.0,
-    "buyTotal": 8350005.0,
-    "diff": -4005025.0,
-    "ret": -47.96,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A459580",
-    "name": "KODEX CD금리액티브(합성)",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 33,
-    "evalTotal": 35408010.0,
-    "buyTotal": 35423549.0,
-    "diff": -15539.0,
-    "ret": -0.04,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A473330",
-    "name": "SOL 미국30년국채커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 119,
-    "evalTotal": 889525.0,
-    "buyTotal": 1101905.0,
-    "diff": -212380.0,
-    "ret": -19.27,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A475080",
-    "name": "KODEX 테슬라커버드콜채권혼합액티브",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1648,
-    "evalTotal": 12739040.0,
-    "buyTotal": 15578300.0,
-    "diff": -2839260.0,
-    "ret": -18.23,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A475720",
-    "name": "RISE 200위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1500,
-    "evalTotal": 13350000.0,
-    "buyTotal": 13080000.0,
-    "diff": 270000.0,
-    "ret": 2.06,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A480030",
-    "name": "ACE 미국S&P500데일리타겟커버드콜(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 7500,
-    "evalTotal": 63112500.0,
-    "buyTotal": 84720336.0,
-    "diff": -21607836.0,
-    "ret": -25.5,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A481180",
-    "name": "SOL 미국AI소프트웨어",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 1408,
-    "evalTotal": 19655680.0,
-    "buyTotal": 18883910.0,
-    "diff": 771770.0,
-    "ret": 4.09,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A483280",
-    "name": "KODEX 미국AI테크TOP10타겟커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 2202,
-    "evalTotal": 20852940.0,
-    "buyTotal": 25499710.0,
-    "diff": -4646770.0,
-    "ret": -18.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A486290",
-    "name": "TIGER 미국나스닥100타겟데일리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1826,
-    "evalTotal": 16214880.0,
-    "buyTotal": 17884370.0,
-    "diff": -1669490.0,
-    "ret": -9.33,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A487230",
-    "name": "KODEX 미국AI전력핵심인프라",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 300,
-    "evalTotal": 4099500.0,
-    "buyTotal": 4533500.0,
-    "diff": -434000.0,
-    "ret": -9.57,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A494300",
-    "name": "KODEX 미국나스닥100데일리커버드콜OTM",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1930,
-    "evalTotal": 14224100.0,
-    "buyTotal": 20770450.0,
-    "diff": -6546350.0,
-    "ret": -31.52,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A498410",
-    "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1271,
-    "evalTotal": 12690935.0,
-    "buyTotal": 16258187.0,
-    "diff": -3567252.0,
-    "ret": -21.94,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A000D0",
-    "name": "TIGER 엔비디아미국채커버드콜밸런스(합성)",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 1006,
-    "evalTotal": 8530880.0,
-    "buyTotal": 9988850.0,
-    "diff": -1457970.0,
-    "ret": -14.6,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0038A0",
-    "name": "KODEX 미국휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 455,
-    "evalTotal": 6613425.0,
-    "buyTotal": 6739398.0,
-    "diff": -125973.0,
-    "ret": -1.87,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0040X0",
-    "name": "SOL 팔란티어미국채커버드콜혼합",
-    "type": "COVERED",
-    "typeLabel": "커버드콜",
-    "qty": 432,
-    "evalTotal": 3749760.0,
-    "buyTotal": 4842369.0,
-    "diff": -1092609.0,
-    "ret": -22.56,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0048K0",
-    "name": "KODEX 차이나휴머노이드로봇",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 726,
-    "evalTotal": 5158230.0,
-    "buyTotal": 7425890.0,
-    "diff": -2267660.0,
-    "ret": -30.54,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0117V0",
-    "name": "TIGER 코리아AI전력기기TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 137,
-    "evalTotal": 1585090.0,
-    "buyTotal": 2242861.0,
-    "diff": -657771.0,
-    "ret": -29.33,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0162Z0",
-    "name": "RISE 삼성전자SK하이닉스채권혼합50",
-    "type": "BOND",
-    "typeLabel": "채권/안전",
-    "qty": 3687,
-    "evalTotal": 41165355.0,
-    "buyTotal": 52253659.0,
-    "diff": -11088304.0,
-    "ret": -21.22,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A0204D0",
-    "name": "KODEX 현대차로보틱스밸류체인TOP3플러스",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 400,
-    "evalTotal": 1912000.0,
-    "buyTotal": 2168000.0,
-    "diff": -256000.0,
-    "ret": -11.81,
-    "targetUp": 15.0,
-    "targetDown": -15.0
-  },
-  {
-    "account": "연금 DC 계좌",
-    "ticker": "A00001",
-    "name": "현금성자산(삼성증권)",
-    "type": "INDEX",
-    "typeLabel": "지수/성장",
-    "qty": 10940872,
-    "evalTotal": 10940872.0,
-    "buyTotal": 10940872.0,
-    "diff": 0.0,
-    "ret": 0.0,
-    "targetUp": 15.0,
-    "targetDown": -15.0
+    const codeText = "const holdingsData = " + JSON.stringify(updatedList, null, 2) + ";";
+    document.getElementById("exportTextarea").value = codeText;
+    document.getElementById("exportModal").style.display = "flex";
   }
-]; 부분에 덮어쓰기 하시면 영구 저장 및 배당금 자동 계산에 반영됩니다.");
-    }).catch(() => {
-      console.log(jsonText);
-      alert("클립보드 복사에 실패했습니다. 개발자 도구(F12) 콘솔에서 JSON 데이터를 확인해 주세요.");
-    });
+
+  function closeExportModal() {
+    document.getElementById("exportModal").style.display = "none";
+  }
+
+  function copyExportTextarea() {
+    const ta = document.getElementById("exportTextarea");
+    ta.select();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(ta.value).then(() => {
+        alert("클립보드에 복사되었습니다!");
+      }).catch(() => {
+        document.execCommand("copy");
+        alert("클립보드에 복사되었습니다!");
+      });
+    } else {
+      document.execCommand("copy");
+      alert("클립보드에 복사되었습니다!");
+    }
   }
 
   function updateTopSummaryCards() {
@@ -3472,15 +2532,17 @@
     const totalRet = totalBuy > 0 ? (totalDiff / totalBuy * 100) : 0;
     const coveredPct = totalEval > 0 ? (coveredEval / totalEval * 100) : 0;
 
-    const cards = document.querySelectorAll(".portfolio-summary-bar .summary-card");
-    if (cards.length >= 2) {
+    const elTotal = document.getElementById("sumTotalEval");
+    const elSub = document.getElementById("sumTotalSub");
+    const elCov = document.getElementById("sumCoveredVal");
+    if (elTotal && elSub) {
       const isUp = totalDiff >= 0;
-      cards[0].querySelector(".summary-val").textContent = `₩ ${totalEval.toLocaleString()}`;
-      const sub0 = cards[0].querySelector(".summary-sub");
-      sub0.className = `summary-sub ${isUp ? 'up' : 'down'}`;
-      sub0.textContent = `${isUp ? '▲ +' : '▼ -'}₩ ${Math.abs(totalDiff).toLocaleString()} (${totalRet >= 0 ? '+' : ''}${totalRet.toFixed(2)}%)`;
-
-      cards[1].querySelector(".summary-val").textContent = `₩ ${coveredEval.toLocaleString()} (${coveredPct.toFixed(2)}%)`;
+      elTotal.textContent = `₩ ${totalEval.toLocaleString()}`;
+      elSub.className = `summary-sub ${isUp ? 'up' : 'down'}`;
+      elSub.textContent = `${isUp ? '▲ +' : '▼ -'}₩ ${Math.abs(totalDiff).toLocaleString()} (${totalRet >= 0 ? '+' : ''}${totalRet.toFixed(2)}%)`;
+    }
+    if (elCov) {
+      elCov.textContent = `₩ ${coveredEval.toLocaleString()} (${coveredPct.toFixed(2)}%)`;
     }
   }
 
@@ -3567,11 +2629,11 @@
     const targetInputsHtml = isCash
       ? `<td style="text-align:right; color:#475569;">-</td><td style="text-align:right; color:#475569;">-</td>`
       : `
-        <td style="text-align:right;">
+        <td style="text-align:right; white-space:nowrap;">
           +<input type="number" class="target-input" style="color:#34d399;" value="${row.targetUp}" step="1"
             onchange="updateItemTarget('${row.account}', '${row.ticker}', 'up', this.value)">%
         </td>
-        <td style="text-align:right;">
+        <td style="text-align:right; white-space:nowrap;">
           -<input type="number" class="target-input" style="color:#fda4af;" value="${row.targetDown}" step="1"
             onchange="updateItemTarget('${row.account}', '${row.ticker}', 'down', this.value)">%
         </td>
@@ -3579,7 +2641,7 @@
 
     return `
       <tr class="${rowClass}">
-        <td style="font-weight:600; color:#94a3b8;">${row.account}</td>
+        <td style="font-weight:600; color:#94a3b8; white-space:nowrap;">${row.account}</td>
         <td>
           <div style="font-weight:600; color:#f1f5f9;">${row.name}</div>
           <div style="font-size:0.72rem; color:var(--text-muted);">${row.ticker}</div>
@@ -3593,11 +2655,11 @@
           ₩ <input type="number" class="price-input" value="${row.unitBuyPrice}" min="0" step="5"
             onchange="updateItemBuyPrice('${row.account}', '${row.ticker}', this.value)">
         </td>
-        <td style="text-align:right; color:#38bdf8; font-weight:700;">₩ ${row.unitCurPrice.toLocaleString()}</td>
-        <td style="text-align:right; font-weight:700; color:#ffffff;">₩ ${row.evalTotal.toLocaleString()}</td>
-        <td style="text-align:right; color:#cbd5e1;">₩ ${row.buyTotal.toLocaleString()}</td>
-        <td style="text-align:right; font-weight:600;" class="${isUp ? 'up':'down'}">${isUp?'+':''}${row.diff.toLocaleString()}</td>
-        <td style="text-align:right; font-weight:700;" class="${isUp ? 'up':'down'}">${isUp?'+':''}${row.ret.toFixed(2)}%</td>
+        <td style="text-align:right; color:#38bdf8; font-weight:700; white-space:nowrap;">₩ ${row.unitCurPrice.toLocaleString()}</td>
+        <td style="text-align:right; font-weight:700; color:#ffffff; white-space:nowrap;">₩ ${row.evalTotal.toLocaleString()}</td>
+        <td style="text-align:right; color:#cbd5e1; white-space:nowrap;">₩ ${row.buyTotal.toLocaleString()}</td>
+        <td style="text-align:right; font-weight:600; white-space:nowrap;" class="${isUp ? 'up':'down'}">${isUp?'+':''}${row.diff.toLocaleString()}</td>
+        <td style="text-align:right; font-weight:700; white-space:nowrap;" class="${isUp ? 'up':'down'}">${isUp?'+':''}${row.ret.toFixed(2)}%</td>
         ${targetInputsHtml}
         <td style="text-align:center;">${signalHtml}</td>
       </tr>
@@ -3752,6 +2814,7 @@
     document.getElementById("swapRemainCashDisplay").textContent = "₩ " + remain.toLocaleString();
   }
 
+  // 초기화 실행
   renderDivMatrixTable();
   renderHoldingsTable();
   renderGuruCompare();
@@ -3770,7 +2833,9 @@
 
   function updateClockDisplay() {
     const el = document.getElementById("lastUpdatedTime");
-    if (el) el.textContent = formatCurrentTimestamp();
+    if (el && !el.textContent.includes("자동 마감 확정")) {
+      el.textContent = formatCurrentTimestamp();
+    }
   }
 
   function triggerRealtimeRefresh() {
@@ -3779,7 +2844,8 @@
       spinIcon.style.transform = "rotate(360deg)";
       setTimeout(() => { spinIcon.style.transform = "rotate(0deg)"; }, 600);
     }
-    updateClockDisplay();
+    const el = document.getElementById("lastUpdatedTime");
+    if (el) el.textContent = formatCurrentTimestamp();
     const btn = document.getElementById("btnRefreshAction");
     if (btn) {
       btn.style.background = "rgba(16, 185, 129, 0.25)";
@@ -3792,9 +2858,6 @@
       }, 800);
     }
   }
-
-  updateClockDisplay();
-  setInterval(updateClockDisplay, 1000);
 </script>
 
 </body>
